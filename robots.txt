@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://generatedstudio.com/sitemap.xml
+Sitemap: https://www.generatedstudio.com/sitemap.xml
